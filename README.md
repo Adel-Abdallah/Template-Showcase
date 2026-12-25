@@ -72,7 +72,7 @@ src/app/
 
 **Adel Abdallah** - Software Engineer
 
-- Portfolio: [adelgafo.website](https://adelgafo.website/)
+- Portfolio: [adelgafo.com](https://adelgafo.com/)
 - Services: [gafohive.io](https://gafohive.io/)
 
 ## License
