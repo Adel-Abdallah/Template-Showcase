@@ -61,7 +61,7 @@ export default function Home() {
             {/* Footer */}
             <footer className={styles.footer}>
                 <div className={styles.footerContent}>
-                    <p>Built by <a href="https://adelgafo.website/" target="_blank" rel="noopener noreferrer">Adel Abdallah</a></p>
+                    <p>Built by <a href="https://adelgafo.com/" target="_blank" rel="noopener noreferrer">Adel Abdallah</a></p>
                     <div className={styles.footerLinks}>
                         <a href="https://gafohive.io/" target="_blank" rel="noopener noreferrer">GafoHive</a>
                         <Link href="/about">About</Link>

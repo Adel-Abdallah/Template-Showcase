@@ -89,7 +89,7 @@ export default function AboutPage() {
                 </section>
 
                 <div className={styles.cta}>
-                    <a href="https://adelgafo.website/" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn}>
+                    <a href="https://adelgafo.com/" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn}>
                         Visit My Portfolio
                     </a>
                     <a href="https://gafohive.io/" target="_blank" rel="noopener noreferrer" className={styles.ctaBtn}>
@@ -104,7 +104,7 @@ export default function AboutPage() {
             <footer className={styles.footer}>
                 <p>© 2025 Adel Abdallah. All rights reserved.</p>
                 <div className={styles.footerLinks}>
-                    <a href="https://adelgafo.website/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+                    <a href="https://adelgafo.com/" target="_blank" rel="noopener noreferrer">Portfolio</a>
                     <a href="https://gafohive.io/" target="_blank" rel="noopener noreferrer">GafoHive</a>
                     <Link href="/contact">Contact</Link>
                 </div>

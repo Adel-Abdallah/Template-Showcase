@@ -31,8 +31,8 @@ export default function ContactPage() {
 
                         <div className={styles.infoItem}>
                             <strong>Portfolio</strong>
-                            <a href="https://adelgafo.website/" target="_blank" rel="noopener noreferrer">
-                                adelgafo.website
+                            <a href="https://adelgafo.com/" target="_blank" rel="noopener noreferrer">
+                                adelgafo.com
                             </a>
                         </div>
 
@@ -95,7 +95,7 @@ export default function ContactPage() {
             <footer className={styles.footer}>
                 <p>© 2025 Adel Abdallah. All rights reserved.</p>
                 <div className={styles.footerLinks}>
-                    <a href="https://adelgafo.website/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+                    <a href="https://adelgafo.com/" target="_blank" rel="noopener noreferrer">Portfolio</a>
                     <a href="https://gafohive.io/" target="_blank" rel="noopener noreferrer">GafoHive</a>
                     <Link href="/about">About</Link>
                 </div>
